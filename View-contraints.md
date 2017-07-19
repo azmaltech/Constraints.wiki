@@ -1,5 +1,5 @@
 import UIKit
-
+// contraints always at last
 class ViewController: UIViewController {
     
     let redView: UIView = {
